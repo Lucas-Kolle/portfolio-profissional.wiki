@@ -26,7 +26,7 @@ A criação da landing page se justifica pela necessidade de apresentar meu port
 |------|----------|-----------|----------------------|
 |1.0   |2026/04/07|Lucas Kolle| TAP Criada e Revisada|
 
-## Marcos do Projeto
+## Marcos do Projeto:
 |Marcos                            |Previsão  |
 |----------------------------------|----------|
 |Organização do Projeto            |2026/04/07|
