@@ -1,5 +1,5 @@
 # 📑 Organização da Documentação ]
 Esse arquivo tem como objetivo organizar a documentação do projeto.
 
-## 📄Termo de Abertura de projeto (TAP)
-- [TAP](url)
+## 📄Documentação Principal
+- [Termo de Abertura de Projeto (TAP)](https://github.com/Lucas-Kolle/portfolio-profissional/wiki/TAP)
