@@ -1,4 +1,4 @@
-# 📑 Organização da Documentação ]
+# 📑 Organização da Documentação
 Esse arquivo tem como objetivo organizar a documentação do projeto.
 
 ## 📄Documentação Principal
